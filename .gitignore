@@ -1,0 +1,5 @@
+wise_private.pem
+wise_public.pem
+/identity.json
+node_modules/
+.env

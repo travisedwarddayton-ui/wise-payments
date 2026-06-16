@@ -1,0 +1,15 @@
+{
+  "name": "wise-pay",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Personal Wise (US account) create-payee -> create-transfer -> fund flow",
+  "scripts": {
+    "pay": "node pay.mjs",
+    "keygen": "node keygen.mjs"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.49",
+    "@langchain/langgraph": "^1.4.2"
+  }
+}

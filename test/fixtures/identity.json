@@ -1,0 +1,21 @@
+{
+  "_note": "FAKE identity data for tests only. No real PII. The real vault (identity.json) is gitignored.",
+  "guardians": [
+    {
+      "name": "Test Guardian",
+      "idType": "NIE",
+      "idNumber": "X1234567L",
+      "email": "guardian@example.com",
+      "phone": "+34 600 000 000"
+    }
+  ],
+  "children": [
+    {
+      "name": "Test Child",
+      "idType": "NIE",
+      "idNumber": "Y7654321M",
+      "dob": null,
+      "passport": null
+    }
+  ]
+}
